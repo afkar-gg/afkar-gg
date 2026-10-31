@@ -20,7 +20,6 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-
 #### Currently Learning
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -31,8 +30,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=afkar-gg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Afkar's GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afkar-gg&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=afkar-gg&theme=tokyonight" alt="Afkar's GitHub Stats" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=afkar-gg&theme=tokyonight" alt="Top Languages" height="165" />
 
 <br/><br/>
 
