@@ -37,12 +37,6 @@
 
 <img src="https://github-readme-streak-stats-eight.vercel.app/?user=afkar-gg&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<br/><br/>
-
-### Contribution Graph
-
-<img src="https://ghchart.rshah.org/7aa2f7/afkar-gg" alt="Afkar's Github Contribution Chart" width="100%" />
-
 </div>
 
 ---
