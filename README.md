@@ -42,5 +42,5 @@
 ---
 
 <div align="center">
-  <sub>Powered by <a href="https://github.com/afkar-gg">afkar-gg</a></sub>
+  <sub>I want to fly</sub>
 </div>
